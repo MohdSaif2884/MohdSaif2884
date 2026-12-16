@@ -2210,6 +2210,23 @@ y="94"
 width="14"
 height="14"
 rx="3"
+fill="#f5c542">
+
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="5s"
+repeatCount="indefinite"/>
+
+
+</rect>
+
+<rect
+x="455"
+y="111"
+width="14"
+height="14"
+rx="3"
 fill="#1d160a">
 
 
@@ -2234,7 +2251,7 @@ y="102"
 font-size="20"
 font-weight="700">
 
-981 days
+982 days
 
 </text>
 
@@ -2274,7 +2291,7 @@ y="202"
 font-size="20"
 font-weight="700">
 
-204
+212
 
 </text>
 
