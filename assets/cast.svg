@@ -97,7 +97,7 @@ fill="#3178c6">
 
 <animate attributeName="width"
 from="0"
-to="223.6"
+to="218.4"
 dur="1.4s"
 begin="0.0s"
 fill="freeze"/>
@@ -110,7 +110,7 @@ text-anchor="end"
 font-size="12"
 style="fill:#8a7a4a">
 
-43%
+42%
 
 </text>
 
@@ -253,7 +253,7 @@ fill="#e44d26">
 
 <animate attributeName="width"
 from="0"
-to="15.6"
+to="20.8"
 dur="1.4s"
 begin="0.8s"
 fill="freeze"/>
@@ -266,7 +266,7 @@ text-anchor="end"
 font-size="12"
 style="fill:#8a7a4a">
 
-3%
+4%
 
 </text>
 
