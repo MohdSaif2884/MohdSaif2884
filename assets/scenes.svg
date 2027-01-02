@@ -2251,6 +2251,23 @@ y="145"
 width="14"
 height="14"
 rx="3"
+fill="#b8860b">
+
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="3s"
+repeatCount="indefinite"/>
+
+
+</rect>
+
+<rect
+x="455"
+y="162"
+width="14"
+height="14"
+rx="3"
 fill="#7a5f12">
 
 
@@ -2315,7 +2332,7 @@ y="202"
 font-size="20"
 font-weight="700">
 
-213
+218
 
 </text>
 
