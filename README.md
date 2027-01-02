@@ -31,6 +31,12 @@ When the same question is asked in Hindi, Hinglish or English, do the same paper
   <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=MohdSaif2884&layout=compact&hide_border=true&bg_color=00000000&title_color=3fb950&text_color=8b949e&langs_count=8" alt="Most used languages in public repositories">
 </div>
 
+### hall of fame
+
+<p align="center">
+  <a href="https://devtrack.live/u/mohdsaif2884"><img src="https://devtrack.live/api/badge/hall-of-fame?user=MohdSaif2884" alt="Mohd Saif’s DevTrack Hall of Fame trophies" width="100%"></a>
+</p>
+
 ### open source
 
 - [DevTrack · Issue #5749](https://github.com/Priyanshu-byte-coder/devtrack/issues/5749) — Reported a scoring bug that counts one pull request multiple times when reviewers ask for changes again.
