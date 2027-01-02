@@ -81,8 +81,13 @@ y="60"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#f5c542">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="3s"
+repeatCount="indefinite"/>
 
 
 </rect>
@@ -93,8 +98,13 @@ y="77"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#b8860b">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="4s"
+repeatCount="indefinite"/>
 
 
 </rect>
@@ -105,7 +115,7 @@ y="94"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#7a5f12">
 
 
 
@@ -117,8 +127,13 @@ y="111"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#f5c542">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="6s"
+repeatCount="indefinite"/>
 
 
 </rect>
@@ -129,8 +144,13 @@ y="128"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#f5c542">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="7s"
+repeatCount="indefinite"/>
 
 
 </rect>
@@ -153,8 +173,13 @@ y="162"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#f5c542">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="4s"
+repeatCount="indefinite"/>
 
 
 </rect>
@@ -165,8 +190,13 @@ y="60"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#f5c542">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="5s"
+repeatCount="indefinite"/>
 
 
 </rect>
@@ -189,8 +219,13 @@ y="94"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#f5c542">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="7s"
+repeatCount="indefinite"/>
 
 
 </rect>
@@ -201,8 +236,13 @@ y="111"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#f5c542">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="3s"
+repeatCount="indefinite"/>
 
 
 </rect>
@@ -213,8 +253,13 @@ y="128"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#f5c542">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="4s"
+repeatCount="indefinite"/>
 
 
 </rect>
@@ -225,8 +270,13 @@ y="145"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#f5c542">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="5s"
+repeatCount="indefinite"/>
 
 
 </rect>
@@ -237,8 +287,13 @@ y="162"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#f5c542">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="6s"
+repeatCount="indefinite"/>
 
 
 </rect>
@@ -249,8 +304,13 @@ y="60"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#f5c542">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="7s"
+repeatCount="indefinite"/>
 
 
 </rect>
@@ -261,7 +321,7 @@ y="77"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#7a5f12">
 
 
 
@@ -273,8 +333,13 @@ y="94"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#f5c542">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="4s"
+repeatCount="indefinite"/>
 
 
 </rect>
@@ -285,8 +350,13 @@ y="111"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#f5c542">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="5s"
+repeatCount="indefinite"/>
 
 
 </rect>
@@ -297,8 +367,13 @@ y="128"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#f5c542">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="6s"
+repeatCount="indefinite"/>
 
 
 </rect>
@@ -309,8 +384,13 @@ y="145"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#f5c542">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="7s"
+repeatCount="indefinite"/>
 
 
 </rect>
@@ -321,8 +401,13 @@ y="162"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#b8860b">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="3s"
+repeatCount="indefinite"/>
 
 
 </rect>
@@ -333,8 +418,13 @@ y="60"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#f5c542">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="4s"
+repeatCount="indefinite"/>
 
 
 </rect>
@@ -345,8 +435,13 @@ y="77"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#f5c542">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="5s"
+repeatCount="indefinite"/>
 
 
 </rect>
@@ -357,8 +452,13 @@ y="94"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#f5c542">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="6s"
+repeatCount="indefinite"/>
 
 
 </rect>
@@ -369,7 +469,7 @@ y="111"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#7a5f12">
 
 
 
@@ -381,8 +481,13 @@ y="128"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#f5c542">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="3s"
+repeatCount="indefinite"/>
 
 
 </rect>
@@ -393,8 +498,13 @@ y="145"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#f5c542">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="4s"
+repeatCount="indefinite"/>
 
 
 </rect>
@@ -405,7 +515,7 @@ y="162"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#7a5f12">
 
 
 
@@ -417,8 +527,13 @@ y="60"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#f5c542">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="6s"
+repeatCount="indefinite"/>
 
 
 </rect>
@@ -429,8 +544,13 @@ y="77"
 width="14"
 height="14"
 rx="3"
-fill="#4a3a10">
+fill="#f5c542">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="7s"
+repeatCount="indefinite"/>
 
 
 </rect>
@@ -453,32 +573,47 @@ y="111"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#b8860b">
 
 
-
-</rect>
-
-<rect
-x="98"
-y="128"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="4s"
+repeatCount="indefinite"/>
 
 
 </rect>
 
 <rect
 x="98"
+y="128"
+width="14"
+height="14"
+rx="3"
+fill="#b8860b">
+
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="5s"
+repeatCount="indefinite"/>
+
+
+</rect>
+
+<rect
+x="98"
 y="145"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#f5c542">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="6s"
+repeatCount="indefinite"/>
 
 
 </rect>
@@ -489,198 +624,6 @@ y="162"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="115"
-y="60"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="115"
-y="77"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="115"
-y="94"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="115"
-y="111"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="115"
-y="128"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="115"
-y="145"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="115"
-y="162"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="132"
-y="60"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="132"
-y="77"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="132"
-y="94"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="132"
-y="111"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="132"
-y="128"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="132"
-y="145"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="132"
-y="162"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="149"
-y="60"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="149"
-y="77"
-width="14"
-height="14"
-rx="3"
 fill="#4a3a10">
 
 
@@ -688,151 +631,7 @@ fill="#4a3a10">
 </rect>
 
 <rect
-x="149"
-y="94"
-width="14"
-height="14"
-rx="3"
-fill="#7a5f12">
-
-
-
-</rect>
-
-<rect
-x="149"
-y="111"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="149"
-y="128"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="149"
-y="145"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="149"
-y="162"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="166"
-y="60"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="166"
-y="77"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="166"
-y="94"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="166"
-y="111"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="166"
-y="128"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="166"
-y="145"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="166"
-y="162"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="183"
+x="115"
 y="60"
 width="14"
 height="14"
@@ -844,7 +643,7 @@ fill="#4a3a10">
 </rect>
 
 <rect
-x="183"
+x="115"
 y="77"
 width="14"
 height="14"
@@ -856,91 +655,7 @@ fill="#1d160a">
 </rect>
 
 <rect
-x="183"
-y="94"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="183"
-y="111"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="183"
-y="128"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="183"
-y="145"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="183"
-y="162"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="200"
-y="60"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="200"
-y="77"
-width="14"
-height="14"
-rx="3"
-fill="#4a3a10">
-
-
-
-</rect>
-
-<rect
-x="200"
+x="115"
 y="94"
 width="14"
 height="14"
@@ -952,19 +667,24 @@ fill="#4a3a10">
 </rect>
 
 <rect
-x="200"
+x="115"
 y="111"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#f5c542">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="6s"
+repeatCount="indefinite"/>
 
 
 </rect>
 
 <rect
-x="200"
+x="115"
 y="128"
 width="14"
 height="14"
@@ -976,175 +696,7 @@ fill="#1d160a">
 </rect>
 
 <rect
-x="200"
-y="145"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="200"
-y="162"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="217"
-y="60"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="217"
-y="77"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="217"
-y="94"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="217"
-y="111"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="217"
-y="128"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="217"
-y="145"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="217"
-y="162"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="234"
-y="60"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="234"
-y="77"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="234"
-y="94"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="234"
-y="111"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="234"
-y="128"
-width="14"
-height="14"
-rx="3"
-fill="#1d160a">
-
-
-
-</rect>
-
-<rect
-x="234"
+x="115"
 y="145"
 width="14"
 height="14"
@@ -1156,7 +708,7 @@ fill="#7a5f12">
 </rect>
 
 <rect
-x="234"
+x="115"
 y="162"
 width="14"
 height="14"
@@ -1168,7 +720,7 @@ fill="#1d160a">
 </rect>
 
 <rect
-x="251"
+x="132"
 y="60"
 width="14"
 height="14"
@@ -1180,43 +732,53 @@ fill="#1d160a">
 </rect>
 
 <rect
-x="251"
+x="132"
 y="77"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#f5c542">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="6s"
+repeatCount="indefinite"/>
 
 
 </rect>
 
 <rect
-x="251"
+x="132"
 y="94"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#b8860b">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="7s"
+repeatCount="indefinite"/>
 
 
 </rect>
 
 <rect
-x="251"
+x="132"
 y="111"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#4a3a10">
 
 
 
 </rect>
 
 <rect
-x="251"
+x="132"
 y="128"
 width="14"
 height="14"
@@ -1228,7 +790,7 @@ fill="#1d160a">
 </rect>
 
 <rect
-x="251"
+x="132"
 y="145"
 width="14"
 height="14"
@@ -1240,32 +802,71 @@ fill="#1d160a">
 </rect>
 
 <rect
-x="251"
+x="132"
 y="162"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#b8860b">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="6s"
+repeatCount="indefinite"/>
 
 
 </rect>
 
 <rect
-x="268"
+x="149"
 y="60"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#f5c542">
+
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="7s"
+repeatCount="indefinite"/>
+
+
+</rect>
+
+<rect
+x="149"
+y="77"
+width="14"
+height="14"
+rx="3"
+fill="#4a3a10">
 
 
 
 </rect>
 
 <rect
-x="268"
-y="77"
+x="149"
+y="94"
+width="14"
+height="14"
+rx="3"
+fill="#f5c542">
+
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="4s"
+repeatCount="indefinite"/>
+
+
+</rect>
+
+<rect
+x="149"
+y="111"
 width="14"
 height="14"
 rx="3"
@@ -1276,7 +877,201 @@ fill="#1d160a">
 </rect>
 
 <rect
-x="268"
+x="149"
+y="128"
+width="14"
+height="14"
+rx="3"
+fill="#b8860b">
+
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="6s"
+repeatCount="indefinite"/>
+
+
+</rect>
+
+<rect
+x="149"
+y="145"
+width="14"
+height="14"
+rx="3"
+fill="#f5c542">
+
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="7s"
+repeatCount="indefinite"/>
+
+
+</rect>
+
+<rect
+x="149"
+y="162"
+width="14"
+height="14"
+rx="3"
+fill="#4a3a10">
+
+
+
+</rect>
+
+<rect
+x="166"
+y="60"
+width="14"
+height="14"
+rx="3"
+fill="#f5c542">
+
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="4s"
+repeatCount="indefinite"/>
+
+
+</rect>
+
+<rect
+x="166"
+y="77"
+width="14"
+height="14"
+rx="3"
+fill="#f5c542">
+
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="5s"
+repeatCount="indefinite"/>
+
+
+</rect>
+
+<rect
+x="166"
+y="94"
+width="14"
+height="14"
+rx="3"
+fill="#b8860b">
+
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="6s"
+repeatCount="indefinite"/>
+
+
+</rect>
+
+<rect
+x="166"
+y="111"
+width="14"
+height="14"
+rx="3"
+fill="#f5c542">
+
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="7s"
+repeatCount="indefinite"/>
+
+
+</rect>
+
+<rect
+x="166"
+y="128"
+width="14"
+height="14"
+rx="3"
+fill="#b8860b">
+
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="3s"
+repeatCount="indefinite"/>
+
+
+</rect>
+
+<rect
+x="166"
+y="145"
+width="14"
+height="14"
+rx="3"
+fill="#f5c542">
+
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="4s"
+repeatCount="indefinite"/>
+
+
+</rect>
+
+<rect
+x="166"
+y="162"
+width="14"
+height="14"
+rx="3"
+fill="#f5c542">
+
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="5s"
+repeatCount="indefinite"/>
+
+
+</rect>
+
+<rect
+x="183"
+y="60"
+width="14"
+height="14"
+rx="3"
+fill="#7a5f12">
+
+
+
+</rect>
+
+<rect
+x="183"
+y="77"
+width="14"
+height="14"
+rx="3"
+fill="#f5c542">
+
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="7s"
+repeatCount="indefinite"/>
+
+
+</rect>
+
+<rect
+x="183"
 y="94"
 width="14"
 height="14"
@@ -1288,7 +1083,7 @@ fill="#7a5f12">
 </rect>
 
 <rect
-x="268"
+x="183"
 y="111"
 width="14"
 height="14"
@@ -1300,7 +1095,215 @@ fill="#1d160a">
 </rect>
 
 <rect
-x="268"
+x="183"
+y="128"
+width="14"
+height="14"
+rx="3"
+fill="#f5c542">
+
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="5s"
+repeatCount="indefinite"/>
+
+
+</rect>
+
+<rect
+x="183"
+y="145"
+width="14"
+height="14"
+rx="3"
+fill="#7a5f12">
+
+
+
+</rect>
+
+<rect
+x="183"
+y="162"
+width="14"
+height="14"
+rx="3"
+fill="#f5c542">
+
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="7s"
+repeatCount="indefinite"/>
+
+
+</rect>
+
+<rect
+x="200"
+y="60"
+width="14"
+height="14"
+rx="3"
+fill="#b8860b">
+
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="3s"
+repeatCount="indefinite"/>
+
+
+</rect>
+
+<rect
+x="200"
+y="77"
+width="14"
+height="14"
+rx="3"
+fill="#f5c542">
+
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="4s"
+repeatCount="indefinite"/>
+
+
+</rect>
+
+<rect
+x="200"
+y="94"
+width="14"
+height="14"
+rx="3"
+fill="#7a5f12">
+
+
+
+</rect>
+
+<rect
+x="200"
+y="111"
+width="14"
+height="14"
+rx="3"
+fill="#b8860b">
+
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="6s"
+repeatCount="indefinite"/>
+
+
+</rect>
+
+<rect
+x="200"
+y="128"
+width="14"
+height="14"
+rx="3"
+fill="#f5c542">
+
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="7s"
+repeatCount="indefinite"/>
+
+
+</rect>
+
+<rect
+x="200"
+y="145"
+width="14"
+height="14"
+rx="3"
+fill="#7a5f12">
+
+
+
+</rect>
+
+<rect
+x="200"
+y="162"
+width="14"
+height="14"
+rx="3"
+fill="#f5c542">
+
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="4s"
+repeatCount="indefinite"/>
+
+
+</rect>
+
+<rect
+x="217"
+y="60"
+width="14"
+height="14"
+rx="3"
+fill="#f5c542">
+
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="5s"
+repeatCount="indefinite"/>
+
+
+</rect>
+
+<rect
+x="217"
+y="77"
+width="14"
+height="14"
+rx="3"
+fill="#1d160a">
+
+
+
+</rect>
+
+<rect
+x="217"
+y="94"
+width="14"
+height="14"
+rx="3"
+fill="#1d160a">
+
+
+
+</rect>
+
+<rect
+x="217"
+y="111"
+width="14"
+height="14"
+rx="3"
+fill="#1d160a">
+
+
+
+</rect>
+
+<rect
+x="217"
 y="128"
 width="14"
 height="14"
@@ -1312,7 +1315,7 @@ fill="#1d160a">
 </rect>
 
 <rect
-x="268"
+x="217"
 y="145"
 width="14"
 height="14"
@@ -1324,7 +1327,7 @@ fill="#1d160a">
 </rect>
 
 <rect
-x="268"
+x="217"
 y="162"
 width="14"
 height="14"
@@ -1336,7 +1339,7 @@ fill="#1d160a">
 </rect>
 
 <rect
-x="285"
+x="234"
 y="60"
 width="14"
 height="14"
@@ -1348,13 +1351,345 @@ fill="#1d160a">
 </rect>
 
 <rect
-x="285"
+x="234"
 y="77"
 width="14"
 height="14"
 rx="3"
 fill="#1d160a">
 
+
+
+</rect>
+
+<rect
+x="234"
+y="94"
+width="14"
+height="14"
+rx="3"
+fill="#1d160a">
+
+
+
+</rect>
+
+<rect
+x="234"
+y="111"
+width="14"
+height="14"
+rx="3"
+fill="#4a3a10">
+
+
+
+</rect>
+
+<rect
+x="234"
+y="128"
+width="14"
+height="14"
+rx="3"
+fill="#b8860b">
+
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="6s"
+repeatCount="indefinite"/>
+
+
+</rect>
+
+<rect
+x="234"
+y="145"
+width="14"
+height="14"
+rx="3"
+fill="#7a5f12">
+
+
+
+</rect>
+
+<rect
+x="234"
+y="162"
+width="14"
+height="14"
+rx="3"
+fill="#b8860b">
+
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="3s"
+repeatCount="indefinite"/>
+
+
+</rect>
+
+<rect
+x="251"
+y="60"
+width="14"
+height="14"
+rx="3"
+fill="#b8860b">
+
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="4s"
+repeatCount="indefinite"/>
+
+
+</rect>
+
+<rect
+x="251"
+y="77"
+width="14"
+height="14"
+rx="3"
+fill="#f5c542">
+
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="5s"
+repeatCount="indefinite"/>
+
+
+</rect>
+
+<rect
+x="251"
+y="94"
+width="14"
+height="14"
+rx="3"
+fill="#f5c542">
+
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="6s"
+repeatCount="indefinite"/>
+
+
+</rect>
+
+<rect
+x="251"
+y="111"
+width="14"
+height="14"
+rx="3"
+fill="#4a3a10">
+
+
+
+</rect>
+
+<rect
+x="251"
+y="128"
+width="14"
+height="14"
+rx="3"
+fill="#f5c542">
+
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="3s"
+repeatCount="indefinite"/>
+
+
+</rect>
+
+<rect
+x="251"
+y="145"
+width="14"
+height="14"
+rx="3"
+fill="#f5c542">
+
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="4s"
+repeatCount="indefinite"/>
+
+
+</rect>
+
+<rect
+x="251"
+y="162"
+width="14"
+height="14"
+rx="3"
+fill="#f5c542">
+
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="5s"
+repeatCount="indefinite"/>
+
+
+</rect>
+
+<rect
+x="268"
+y="60"
+width="14"
+height="14"
+rx="3"
+fill="#b8860b">
+
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="6s"
+repeatCount="indefinite"/>
+
+
+</rect>
+
+<rect
+x="268"
+y="77"
+width="14"
+height="14"
+rx="3"
+fill="#f5c542">
+
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="7s"
+repeatCount="indefinite"/>
+
+
+</rect>
+
+<rect
+x="268"
+y="94"
+width="14"
+height="14"
+rx="3"
+fill="#f5c542">
+
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="3s"
+repeatCount="indefinite"/>
+
+
+</rect>
+
+<rect
+x="268"
+y="111"
+width="14"
+height="14"
+rx="3"
+fill="#f5c542">
+
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="4s"
+repeatCount="indefinite"/>
+
+
+</rect>
+
+<rect
+x="268"
+y="128"
+width="14"
+height="14"
+rx="3"
+fill="#f5c542">
+
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="5s"
+repeatCount="indefinite"/>
+
+
+</rect>
+
+<rect
+x="268"
+y="145"
+width="14"
+height="14"
+rx="3"
+fill="#7a5f12">
+
+
+
+</rect>
+
+<rect
+x="268"
+y="162"
+width="14"
+height="14"
+rx="3"
+fill="#f5c542">
+
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="7s"
+repeatCount="indefinite"/>
+
+
+</rect>
+
+<rect
+x="285"
+y="60"
+width="14"
+height="14"
+rx="3"
+fill="#f5c542">
+
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="3s"
+repeatCount="indefinite"/>
+
+
+</rect>
+
+<rect
+x="285"
+y="77"
+width="14"
+height="14"
+rx="3"
+fill="#f5c542">
+
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="4s"
+repeatCount="indefinite"/>
 
 
 </rect>
@@ -1425,8 +1760,13 @@ y="60"
 width="14"
 height="14"
 rx="3"
-fill="#7a5f12">
+fill="#f5c542">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="5s"
+repeatCount="indefinite"/>
 
 
 </rect>
@@ -1437,8 +1777,13 @@ y="77"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#f5c542">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="6s"
+repeatCount="indefinite"/>
 
 
 </rect>
@@ -1449,8 +1794,13 @@ y="94"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#b8860b">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="7s"
+repeatCount="indefinite"/>
 
 
 </rect>
@@ -1485,8 +1835,13 @@ y="145"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#b8860b">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="5s"
+repeatCount="indefinite"/>
 
 
 </rect>
@@ -1497,8 +1852,13 @@ y="162"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#b8860b">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="6s"
+repeatCount="indefinite"/>
 
 
 </rect>
@@ -1509,7 +1869,7 @@ y="60"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#7a5f12">
 
 
 
@@ -1533,8 +1893,13 @@ y="94"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#f5c542">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="4s"
+repeatCount="indefinite"/>
 
 
 </rect>
@@ -1545,8 +1910,13 @@ y="111"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#b8860b">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="5s"
+repeatCount="indefinite"/>
 
 
 </rect>
@@ -1557,8 +1927,13 @@ y="128"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#f5c542">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="6s"
+repeatCount="indefinite"/>
 
 
 </rect>
@@ -1569,8 +1944,13 @@ y="145"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#f5c542">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="7s"
+repeatCount="indefinite"/>
 
 
 </rect>
@@ -1605,8 +1985,13 @@ y="77"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#f5c542">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="5s"
+repeatCount="indefinite"/>
 
 
 </rect>
@@ -1641,7 +2026,7 @@ y="128"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#7a5f12">
 
 
 
@@ -1682,8 +2067,13 @@ y="60"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#f5c542">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="6s"
+repeatCount="indefinite"/>
 
 
 </rect>
@@ -1838,8 +2228,13 @@ y="162"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#f5c542">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="4s"
+repeatCount="indefinite"/>
 
 
 </rect>
@@ -1850,8 +2245,13 @@ y="60"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#f5c542">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="5s"
+repeatCount="indefinite"/>
 
 
 </rect>
@@ -1910,8 +2310,13 @@ y="145"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#b8860b">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="5s"
+repeatCount="indefinite"/>
 
 
 </rect>
@@ -2239,8 +2644,13 @@ y="128"
 width="14"
 height="14"
 rx="3"
-fill="#1d160a">
+fill="#f5c542">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="7s"
+repeatCount="indefinite"/>
 
 
 </rect>
@@ -2251,7 +2661,7 @@ y="145"
 width="14"
 height="14"
 rx="3"
-fill="#b8860b">
+fill="#f5c542">
 
 
 <animate attributeName="opacity"
@@ -2268,8 +2678,13 @@ y="162"
 width="14"
 height="14"
 rx="3"
-fill="#7a5f12">
+fill="#f5c542">
 
+
+<animate attributeName="opacity"
+values="1;.55;1"
+dur="4s"
+repeatCount="indefinite"/>
 
 
 </rect>
@@ -2292,7 +2707,7 @@ y="102"
 font-size="20"
 font-weight="700">
 
-999 days
+1000 days
 
 </text>
 
@@ -2312,7 +2727,7 @@ y="152"
 font-size="20"
 font-weight="700">
 
-2 days
+27 days
 
 </text>
 
@@ -2332,7 +2747,7 @@ y="202"
 font-size="20"
 font-weight="700">
 
-218
+1822
 
 </text>
 
