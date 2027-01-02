@@ -2,65 +2,51 @@
 
 # Mohd Saif
 
-**AI / ML Engineer in Progress · Full-Stack Developer · Open-Source Contributor**
-
 <samp>
-B.Tech in Artificial Intelligence · KIET Group of Institutions · Class of 2028
-</samp>
-
-<br/><br/>
-
 <a href="https://github.com/MohdSaif2884?tab=repositories">projects</a> ·
-<a href="https://github.com/pulls?q=is%3Apr+author%3AMohdSaif2884">open source</a> ·
-<a href="https://github.com/MohdSaif2884/DSA">DSA</a>
+<a href="#research">research</a> ·
+<a href="https://github.com/pulls?q=is%3Apr+author%3AMohdSaif2884">pull requests</a> ·
+<a href="#open-source">open source</a>
+</samp>
 
 </div>
 
----
+<br/>
 
-### about
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MohdSaif2884/MohdSaif2884/main/profile-3d-contrib/profile-night-green.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/MohdSaif2884/MohdSaif2884/main/profile-3d-contrib/profile-green.svg" alt="Mohd Saif’s 3D GitHub contribution calendar, language breakdown and activity radar">
+</picture>
 
-I build practical AI/ML and full-stack applications, explore retrieval-augmented generation (RAG), and contribute fixes and tests to open-source projects.
+### research
 
-- **Focus:** Generative AI, LLM applications, RAG, machine learning, backend engineering and developer tools.
-- **Stack:** Python, C++, TypeScript, JavaScript, SQL, React, AWS, Docker and Kubernetes.
-- **Learning:** Production software engineering, code review, testing and open-source collaboration.
-- **Certifications:** AWS Certified Cloud Practitioner · AWS Certified Solutions Architect.
+**MedAlign-RAG · Multilingual medical search**  
+When the same question is asked in Hindi, Hinglish or English, do the same papers come up? I’m testing how combining five retrieval methods affects the top ten results on NFCorpus.
 
-### selected projects
+### stats
 
-- **[Aegis-AI](https://github.com/MohdSaif2884/Aegis-AI)** — AI project.
-- **[AI Trip Planner](https://github.com/MohdSaif2884/ai-trip-planner)** — AI-powered trip planning project.
-- **[Air Quality Index Prediction](https://github.com/MohdSaif2884/-Air-Quality-Index-AQI-Prediction)** — Machine-learning project.
-- **[DSA](https://github.com/MohdSaif2884/DSA)** — Data structures and algorithms practice.
+<div align="center">
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=MohdSaif2884&show_icons=true&hide_border=true&bg_color=00000000&title_color=3fb950&icon_color=3fb950&text_color=8b949e" alt="Mohd Saif’s GitHub stats">
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=MohdSaif2884&layout=compact&hide_border=true&bg_color=00000000&title_color=3fb950&text_color=8b949e&langs_count=8" alt="Most used languages in public repositories">
+</div>
 
-### open-source work
+### open source
 
-Real bug fixes and regression tests submitted for maintainer review:
-
-- [AWS SDK for pandas — PR #3737](https://github.com/aws/aws-sdk-pandas/pull/3737): preserve embedded source URIs when copying S3 objects.
-- [AWS CloudFormation cfn-lint — PR #5326](https://github.com/aws-cloudformation/cfn-lint/pull/5326): honor explicit lint regions when configuration omits them.
-- [Troposphere — PR #2399](https://github.com/cloudtools/troposphere/pull/2399): validate full Lambda environment variable names.
-
-*PRs listed here are contributions submitted for review; submission does not imply merging.*
-
-### github activity
+- [DevTrack · Issue #5749](https://github.com/Priyanshu-byte-coder/devtrack/issues/5749) — Reported how repeated requests for changes on one pull request can inflate a developer’s score.
+- [AWS SDK for pandas · PR #3737](https://github.com/aws/aws-sdk-pandas/pull/3737) — Proposed a fix to keep distinct S3 object keys from overwriting each other during a copy.
+- [AWS cfn-lint · PR #5326](https://github.com/aws-cloudformation/cfn-lint/pull/5326) — Preserved the caller’s AWS regions when passing extra lint settings.
+- [Troposphere · PR #2399](https://github.com/cloudtools/troposphere/pull/2399) — Added validation for the full name of a Lambda environment variable.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=MohdSaif2884&show_icons=true&hide_border=true&theme=transparent" height="160" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohdSaif2884&layout=compact&hide_border=true&theme=transparent&langs_count=8" height="160" alt="Top languages" />
+<samp>
+<a href="https://github.com/MohdSaif2884/Aegis-AI">Aegis-AI</a> ·
+<a href="https://github.com/MohdSaif2884/ai-trip-planner">AI Trip Planner</a> ·
+<a href="https://github.com/MohdSaif2884/-Air-Quality-Index-AQI-Prediction">AQI Prediction</a>
+</samp>
 
-<br/>
+<sub>B.Tech in Artificial Intelligence · KIET Group of Institutions · 2028</sub>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MohdSaif2884&theme=github-compact&hide_border=true" alt="Contribution activity graph" width="100%" />
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=MohdSaif2884&color=555555&style=flat-square&label=profile+views" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=MohdSaif2884&color=285943&style=flat-square&label=views" alt="Profile views">
 
 </div>
-
----
-
-<div align="center"><samp>Building useful software. Learning in public. Contributing with care.</samp></div>
