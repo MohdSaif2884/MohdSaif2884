@@ -4,7 +4,8 @@
 
 <samp>
 <a href="https://github.com/MohdSaif2884?tab=repositories">projects</a> ·
-<a href="#research">research</a> ·
+<a href="https://www.linkedin.com/in/mohd-saif-05978127a/">linkedin</a> ·
+<a href="https://leetcode.com/u/mohdsaif2884/">leetcode</a> ·
 <a href="https://github.com/pulls?q=is%3Apr+author%3AMohdSaif2884">pull requests</a> ·
 <a href="#open-source">open source</a>
 </samp>
@@ -32,7 +33,7 @@ When the same question is asked in Hindi, Hinglish or English, do the same paper
 
 ### open source
 
-- [DevTrack · Issue #5749](https://github.com/Priyanshu-byte-coder/devtrack/issues/5749) — Reported how repeated requests for changes on one pull request can inflate a developer’s score.
+- [DevTrack · Issue #5749](https://github.com/Priyanshu-byte-coder/devtrack/issues/5749) — Reported a scoring bug that counts one pull request multiple times when reviewers ask for changes again.
 - [AWS SDK for pandas · PR #3737](https://github.com/aws/aws-sdk-pandas/pull/3737) — Proposed a fix to keep distinct S3 object keys from overwriting each other during a copy.
 - [AWS cfn-lint · PR #5326](https://github.com/aws-cloudformation/cfn-lint/pull/5326) — Preserved the caller’s AWS regions when passing extra lint settings.
 - [Troposphere · PR #2399](https://github.com/cloudtools/troposphere/pull/2399) — Added validation for the full name of a Lambda environment variable.
